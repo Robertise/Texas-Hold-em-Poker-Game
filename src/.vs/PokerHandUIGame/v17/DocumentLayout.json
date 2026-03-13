@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\betting\\blindmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:betting\\blindmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\gamemanagement\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:gamemanagement\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\gamemanagement\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:gamemanagement\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\players\\aiplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:players\\aiplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\betting\\showdownhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:betting\\showdownhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\betting\\potdistributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:betting\\potdistributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\betting\\pot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:betting\\pot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|c:\\users\\admin\\source\\repos\\pokerhanduigame\\betting\\playertracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05944B08-7DA3-C54E-3D12-069D7DDEF1D1}|PokerHandUIGame.csproj|solutionrelative:betting\\playertracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\GameManagement\\GameController.cs",
+              "RelativeDocumentMoniker": "GameManagement\\GameController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\GameManagement\\GameController.cs",
+              "RelativeToolTip": "GameManagement\\GameController.cs",
+              "ViewState": "AgIAAFUBAAAAAAAAAAArwG0BAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T14:36:40.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlindManager.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\BlindManager.cs",
+              "RelativeDocumentMoniker": "Betting\\BlindManager.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\BlindManager.cs",
+              "RelativeToolTip": "Betting\\BlindManager.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T13:45:29.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\GameManagement\\GameManager.cs",
+              "RelativeDocumentMoniker": "GameManagement\\GameManager.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\GameManagement\\GameManager.cs",
+              "RelativeToolTip": "GameManagement\\GameManager.cs",
+              "ViewState": "AgIAAFkBAAAAAAAAAAAAAHUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T14:11:13.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AIPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Players\\AIPlayer.cs",
+              "RelativeDocumentMoniker": "Players\\AIPlayer.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Players\\AIPlayer.cs",
+              "RelativeToolTip": "Players\\AIPlayer.cs",
+              "ViewState": "AgIAAMcBAAAAAAAAAAAjwNcBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T14:36:04.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShowdownHandler.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\ShowdownHandler.cs",
+              "RelativeDocumentMoniker": "Betting\\ShowdownHandler.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\ShowdownHandler.cs",
+              "RelativeToolTip": "Betting\\ShowdownHandler.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwD4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T14:02:25.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PotDistributor.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\PotDistributor.cs",
+              "RelativeDocumentMoniker": "Betting\\PotDistributor.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\PotDistributor.cs",
+              "RelativeToolTip": "Betting\\PotDistributor.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAAAOoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T14:02:05.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pot.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\Pot.cs",
+              "RelativeDocumentMoniker": "Betting\\Pot.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\Pot.cs",
+              "RelativeToolTip": "Betting\\Pot.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAUwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T14:01:45.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerTracker.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\PlayerTracker.cs",
+              "RelativeDocumentMoniker": "Betting\\PlayerTracker.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Betting\\PlayerTracker.cs",
+              "RelativeToolTip": "Betting\\PlayerTracker.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvxMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T14:01:30.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\PokerHandUIGame\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T09:07:51.047Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 114,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
